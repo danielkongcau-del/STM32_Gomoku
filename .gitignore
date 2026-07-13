@@ -1,0 +1,20 @@
+# STM32CubeIDE build output
+/Debug/
+/Release/
+
+# Python caches and local environments
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test, editor, and operating-system artifacts
+.pytest_cache/
+.idea/
+.vscode/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
